@@ -22,9 +22,11 @@
     <%= javascript_importmap_tags %>
   </head>
 
-  <body>
-    <main class="container mx-auto mt-28 px-5 flex">
-      <%= yield %>
-    </main>
-  </body>
+  <body class="bg-slate-50 text-slate-900">
+  <%= render "demo/navbar" if controller_name == "demo" %>
+
+  <main>
+    <%= yield %>
+  </main>
+</body>
 </html>
