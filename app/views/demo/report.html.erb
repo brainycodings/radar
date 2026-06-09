@@ -1,0 +1,105 @@
+<div class="min-h-screen bg-slate-50">
+  <div class="mx-auto max-w-6xl px-6 py-10">
+    <div class="flex items-center justify-between">
+      <div>
+        <p class="text-sm font-semibold text-blue-700">Fiche d’audit générée</p>
+        <h1 class="mt-2 text-3xl font-bold text-slate-900">
+          Contravention radar — excès de vitesse
+        </h1>
+      </div>
+
+      <%= link_to "Voir l’offre",
+          "/demo/pricing",
+          class: "rounded-lg bg-blue-700 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-800" %>
+    </div>
+
+    <div class="mt-8 rounded-2xl bg-green-50 p-6 ring-1 ring-green-200">
+      <p class="text-sm font-semibold text-green-800">Statut estimé</p>
+      <p class="mt-2 text-2xl font-bold text-green-900">
+        Contestable — 18 jours restants estimés
+      </p>
+      <p class="mt-2 text-sm text-green-800">
+        Estimation basée sur les dates extraites. Validation finale par l’avocat.
+      </p>
+    </div>
+
+    <div class="mt-8 grid gap-6 lg:grid-cols-2">
+      <section class="rounded-2xl bg-white p-6 shadow-sm">
+        <h2 class="text-xl font-bold text-slate-900">Informations extraites</h2>
+
+        <dl class="mt-5 space-y-3 text-sm">
+          <div class="flex justify-between border-b border-slate-100 pb-2">
+            <dt class="text-slate-500">Date de l’infraction</dt>
+            <dd class="font-medium text-slate-900">12/05/2026</dd>
+          </div>
+
+          <div class="flex justify-between border-b border-slate-100 pb-2">
+            <dt class="text-slate-500">Date de l’avis</dt>
+            <dd class="font-medium text-slate-900">18/05/2026</dd>
+          </div>
+
+          <div class="flex justify-between border-b border-slate-100 pb-2">
+            <dt class="text-slate-500">Lieu</dt>
+            <dd class="font-medium text-slate-900">A6 — sens Paris-Lyon</dd>
+          </div>
+
+          <div class="flex justify-between border-b border-slate-100 pb-2">
+            <dt class="text-slate-500">Vitesse autorisée</dt>
+            <dd class="font-medium text-slate-900">90 km/h</dd>
+          </div>
+
+          <div class="flex justify-between border-b border-slate-100 pb-2">
+            <dt class="text-slate-500">Vitesse retenue</dt>
+            <dd class="font-medium text-slate-900">102 km/h</dd>
+          </div>
+
+          <div class="flex justify-between">
+            <dt class="text-slate-500">Retrait de points</dt>
+            <dd class="font-medium text-slate-900">1 point</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="rounded-2xl bg-white p-6 shadow-sm">
+        <h2 class="text-xl font-bold text-slate-900">Points de vigilance</h2>
+
+        <div class="mt-5 space-y-4">
+          <div class="rounded-xl border border-amber-200 bg-amber-50 p-4">
+            <p class="font-semibold text-amber-900">À vérifier — Localisation possiblement imprécise</p>
+            <p class="mt-1 text-sm text-amber-800">
+              Le point kilométrique exact n’apparaît pas dans les informations extraites.
+            </p>
+          </div>
+
+          <div class="rounded-xl border border-amber-200 bg-amber-50 p-4">
+            <p class="font-semibold text-amber-900">À vérifier — Contrôle métrologique du radar</p>
+            <p class="mt-1 text-sm text-amber-800">
+              La date de dernière vérification n’est pas visible sur l’avis.
+              Demander le PV ou les pièces techniques.
+            </p>
+          </div>
+
+          <div class="rounded-xl border border-green-200 bg-green-50 p-4">
+            <p class="font-semibold text-green-900">Calculé — Délai de contestation</p>
+            <p class="mt-1 text-sm text-green-800">
+              Le délai semble encore ouvert à partir des dates extraites.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="mt-8 rounded-2xl bg-white p-6 shadow-sm">
+      <h2 class="text-xl font-bold text-slate-900">Checklist avocat</h2>
+
+      <ul class="mt-5 grid gap-3 text-sm text-slate-700 md:grid-cols-2">
+        <li>☐ Demander le procès-verbal</li>
+        <li>☐ Demander le cliché</li>
+        <li>☐ Vérifier l’homologation de l’appareil</li>
+        <li>☐ Vérifier le contrôle périodique</li>
+        <li>☐ Vérifier la précision de la localisation</li>
+        <li>☐ Vérifier les conditions de contestation</li>
+      </ul>
+    </section>
+  </div>
+</div>

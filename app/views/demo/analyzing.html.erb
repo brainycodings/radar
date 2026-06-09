@@ -1,0 +1,35 @@
+<div class="min-h-screen bg-slate-50">
+  <div class="mx-auto max-w-3xl px-6 py-20">
+    <h1 class="text-3xl font-bold text-slate-900">
+      Analyse du dossier en cours
+    </h1>
+
+    <p class="mt-4 text-slate-600">
+      L’assistant extrait les informations clés et prépare la fiche d’audit.
+    </p>
+
+    <div class="mt-10 space-y-4">
+      <div class="rounded-xl bg-white p-5 shadow-sm">
+        ✓ Extraction des dates et informations principales
+      </div>
+
+      <div class="rounded-xl bg-white p-5 shadow-sm">
+        ✓ Calcul du délai de contestation
+      </div>
+
+      <div class="rounded-xl bg-white p-5 shadow-sm">
+        ✓ Identification des points de vigilance procéduraux
+      </div>
+
+      <div class="rounded-xl bg-white p-5 shadow-sm">
+        ✓ Préparation de la checklist avocat
+      </div>
+    </div>
+
+    <div class="mt-10">
+      <%= link_to "Voir la fiche d’audit",
+          "/demo/report",
+          class: "rounded-lg bg-blue-700 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-800" %>
+    </div>
+  </div>
+</div>
